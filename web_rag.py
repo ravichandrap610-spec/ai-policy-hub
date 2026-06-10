@@ -40,7 +40,7 @@ if uploaded_file is not None:
     if st.session_state.processed_filename != current_filename:
         with st.spinner(f"Processing '{current_filename}'..."):
             # Save the uploaded file temporarily to the local disk
-            temp_file_path = os.path.join("C:\\aidairy", "temp_upload.pdf")
+            temp_file_path = "temp_upload.pdf"
             with open(temp_file_path, "wb") as f:
                 f.write(uploaded_file.getbuffer())
             
